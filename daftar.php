@@ -34,6 +34,24 @@
             <label>Tanggal Lahir</label><br>
             <input type="date" name="tanggal_lahir">
         </p>
+        <p>
+            <label>Alamat</label><br>
+            <textarea name="alamat" rows="3" cols="30"></textarea>
+        </p>
+        <p>
+            <label>Asal Sekolah</label><br>
+            <input type="text" name="asal_sekolah">
+        </p>
+        <p>
+            <label>Pilihan Program Studi</label><br>
+
+            <select name="pilihan prodi">
+                <option value="">-- pilih prodi> --<</option>
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Sistem Informasi">Sistem Informasi</option>
+
+            </select>
+        </p>
         <button type="submit">daftar</button>
     </form>
 </body>
