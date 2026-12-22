@@ -21,6 +21,19 @@
             <label>No HP</label><br>
             <input type="text" name="no_hp">
         </p>
+        <p>
+            <label>Jenis kelamin</label><br>
+            <input type="radio" name="jenis_kelamin" value="laki-laki"> laki-laki
+            <input type="radio" name="jenis_kelamin" value="perempuan"> perempuah
+        </p>
+        <p>
+            <label>Tempat Lahir</label><br>
+            <input type="text" name="tempat_lahir">
+        </p>
+        <p>
+            <label>Tanggal Lahir</label><br>
+            <input type="date" name="tanggal_lahir">
+        </p>
         <button type="submit">daftar</button>
     </form>
 </body>
