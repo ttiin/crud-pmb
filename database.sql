@@ -1,11 +1,11 @@
 CREATE DATABASE IF NOT EXISTS db_pmb;
 USE db_pmb;
 
-CREATE TABLE pendaftaran (
+CREATE TABLE pendaftar (
     id INT AUTO_INCREMENT PRIMARY KEY,
     no_pendaftaran VARCHAR(20) NOT NULL,
     nama_lengkap VARCHAR(100) NOT NULL,
-    jenis_lengkap VARCHAR(15) NOT NULL,
+    jenis_kelamin VARCHAR(15) NOT NULL,
     tempat_lahir VARCHAR(50) NOT NULL,
     tanggal_lahir DATE NOT NULL,
     no_hp VARCHAR(15) NOT NULL,
