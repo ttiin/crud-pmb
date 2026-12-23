@@ -11,41 +11,41 @@
     <form action="proses_daftar.php" method="POST">
         <p>
             <label>Nama Lengkap</label><br>
-            <input type="text" name="nama_lengkap">
+            <input type="text" name="nama_lengkap" required>
         </p>
         <p>
             <label>Email</label><br>
-            <input type="email" name="email">
+            <input type="email" name="email" require>
         </p>
         <p>
             <label>No HP</label><br>
-            <input type="text" name="no_hp">
+            <input type="text" name="no_hp" require>
         </p>
         <p>
             <label>Jenis kelamin</label><br>
-            <input type="radio" name="jenis_kelamin" value="laki-laki"> laki-laki
-            <input type="radio" name="jenis_kelamin" value="perempuan"> perempuah
+            <input type="radio" name="jenis_kelamin" value="laki-laki" require> laki-laki
+            <input type="radio" name="jenis_kelamin" value="perempuan"> perempuan
         </p>
         <p>
             <label>Tempat Lahir</label><br>
-            <input type="text" name="tempat_lahir">
+            <input type="text" name="tempat_lahir" require>
         </p>
         <p>
             <label>Tanggal Lahir</label><br>
-            <input type="date" name="tanggal_lahir">
+            <input type="date" name="tanggal_lahir" require>
         </p>
         <p>
             <label>Alamat</label><br>
-            <textarea name="alamat" rows="3" cols="30"></textarea>
+            <textarea name="alamat" rows="3" cols="30" require></textarea>
         </p>
         <p>
             <label>Asal Sekolah</label><br>
-            <input type="text" name="asal_sekolah">
+            <input type="text" name="asal_sekolah" require>
         </p>
         <p>
             <label>Pilihan Program Studi</label><br>
 
-            <select name="pilihan prodi">
+            <select name="pilihan prodi" require>
                 <option value="">-- pilih prodi> --<</option>
                 <option value="Teknik Informatika">Teknik Informatika</option>
                 <option value="Sistem Informasi">Sistem Informasi</option>
