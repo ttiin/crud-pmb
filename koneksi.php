@@ -4,8 +4,8 @@ $user = "root";
 $pass = "";
 $db   = "db_pmb";
 
-$coon = mysqli_connect($host, $user, $pass, $db);
+$conn = mysqli_connect($host, $user, $pass, $db);
 
-if (!$coon) {
+if (!$conn) {
     die("koneksi gagal: " . mysqli_connect_error());
 }
