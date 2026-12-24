@@ -25,7 +25,8 @@ mysqli_stmt_bind_param($stmt, "sssssssssss",
     $no_hp, $email, $alamat, $asal_sekolah, $pilihan_prodi, $tanggal_daftar);
     
 if (mysqli_stmt_execute($stmt)) {
-    echo "Data berhasil disimpan! No pendaftaran: " . $no_pendaftaran;
+   header("location: sukser.php?no=" . $no_pendaftaran);
+   exit;
 } else {
     echo "Gagal menyimpan data: " . mysqli_error($conn);
 }
