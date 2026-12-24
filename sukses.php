@@ -1,0 +1,18 @@
+<?php
+$no_pendaftaran = $_GET['no'];
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pendaftaran berhasil</title>
+</head>
+<body>
+    <h1>pendaftaran berhasil</h1>
+    <p>terima kasih sudah mendaftar.</p>
+    <p>Nomor pendaftaranmu: <strong><?php echo htmlspecialchars($no_pendaftaran); ?></strong></p>
+    <p>Simpan nomor ini untuk mengecek status pendaftaranmu.</p>
+    <a href="index.php">kembali ke Beranda</a>
+</body>
+</html>
