@@ -1,0 +1,38 @@
+<?php
+include "../koneksi.php";
+
+$query = mysqli_query($conn, "SELECT * FROM pendaftar ORDER BY id DESC");
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Pendaftar</title>
+</head>
+<body>
+    <h1>Data Pendaftar</h1>
+
+    <table border="1" cellpadding="8" cellspacing="=">
+        <tr>
+            <th>No</th>
+            <th>No pendaftaran</th>
+            <th>Nama lengkap</th>
+            <th>pilihan prodi</th>
+            <th>status</th>
+        </tr>
+        <?php
+        $no = 1;
+        while ($row = mysqli_fetch_assoc($query)) {
+        ?>
+        <tr>
+            <td><?php echo $no++; ?></td>
+            <td><?php echo htmlspecialchars($row['no_pendaftaran']); ?></td>
+            <td><?php echo htmlspecialchars($row['nama_lengkap']); ?></td>
+            <td><?php echo htmlspecialchars($row['pilihan_prodi']); ?></td>
+            <td><?php echo htmlspecialchars($row['status']); ?></td>
+        </tr>
+        <?phph } ?>
+    </table>
+</body>
+</html>
