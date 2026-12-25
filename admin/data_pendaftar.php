@@ -23,6 +23,7 @@ $query = mysqli_query($conn, "SELECT * FROM pendaftar ORDER BY id DESC");
             <th>pilihan_prodi</th>
             <th>Tanggal Daftar</th>
             <th>status</th>
+            <th>aksi</th>
         </tr>
         <?php
         $no = 1;
@@ -37,6 +38,13 @@ $query = mysqli_query($conn, "SELECT * FROM pendaftar ORDER BY id DESC");
             <td><?php echo htmlspecialchars($row['pilihan_prodi']); ?></td>
             <td><?php echo htmlspecialchars($row['tanggal_daftar']); ?></td>
             <td><?php echo htmlspecialchars($row['status']); ?></td>
+            <td><?php echo htmlspecialchars($row['status']); ?></td>
+            <td>
+                <a href="detail.php?id=<?php echo $row['id']; ?>">Detail</a>
+                <a href="edit.php?id=<?php echo $row['id']; ?>">Edit</a>
+                <a href="hapus.php?id=<?php echo $row['id']; ?>">hapus</a>
+                
+            </td>
         </tr>
         <?phph } ?>
     </table>
