@@ -39,9 +39,9 @@ $query = mysqli_query($conn, "SELECT * FROM pendaftar ORDER BY id DESC");
             <td><?php echo htmlspecialchars($row['tanggal_daftar']); ?></td>
             <td><?php echo htmlspecialchars($row['status']); ?></td>
             <td>
-                <a href="detail.php?id=<?php echo $row['id']; ?>">Detail</a>
-                <a href="edit.php?id=<?php echo $row['id']; ?>">Edit</a>
-                <a href="hapus.php?id=<?php echo $row['id']; ?>">hapus</a>
+                <a href="detail.php?id=<?php echo $row['id']; ?>">Detail</a> |
+                <a href="edit.php?id=<?php echo $row['id']; ?>">Edit</a> | 
+                <a href="hapus.php?id=<?php echo $row['id']; ?>">hapus</a>  |
                 
             </td>
         </tr>
