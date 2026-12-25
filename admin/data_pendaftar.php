@@ -18,7 +18,10 @@ $query = mysqli_query($conn, "SELECT * FROM pendaftar ORDER BY id DESC");
             <th>No</th>
             <th>No pendaftaran</th>
             <th>Nama lengkap</th>
-            <th>pilihan prodi</th>
+            <th>Jenis kelamin</th>
+            <th>No HP</th>
+            <th>pilihan_prodi</th>
+            <th>Tanggal Daftar</th>
             <th>status</th>
         </tr>
         <?php
@@ -29,7 +32,10 @@ $query = mysqli_query($conn, "SELECT * FROM pendaftar ORDER BY id DESC");
             <td><?php echo $no++; ?></td>
             <td><?php echo htmlspecialchars($row['no_pendaftaran']); ?></td>
             <td><?php echo htmlspecialchars($row['nama_lengkap']); ?></td>
+            <td><?php echo htmlspecialchars($row['jenis_kelamin']); ?></td>
+            <td><?php echo htmlspecialchars($row['no_hp']); ?></td>
             <td><?php echo htmlspecialchars($row['pilihan_prodi']); ?></td>
+            <td><?php echo htmlspecialchars($row['tanggal_daftar']); ?></td>
             <td><?php echo htmlspecialchars($row['status']); ?></td>
         </tr>
         <?phph } ?>
