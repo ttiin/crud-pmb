@@ -46,7 +46,7 @@ $query = mysqli_query($conn, "SELECT * FROM pendaftar ORDER BY id DESC");
                 
             </td>
         </tr>
-        <?phph } ?>
+        <?php } ?>
     </table>
 </body>
 </html>
