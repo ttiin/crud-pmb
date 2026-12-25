@@ -27,5 +27,5 @@ if (mysqli_stmt_execute($stmt)) {
     header("location: data_pendaftar.php");
     exit;
 } else {
-    echo "Gagal mengubah data: " . mysqli_error($conn)
+    echo "Gagal mengubah data: " . mysqli_error($conn);
 }
