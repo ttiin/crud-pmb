@@ -41,7 +41,7 @@ $query = mysqli_query($conn, "SELECT * FROM pendaftar ORDER BY id DESC");
             <td>
                 <a href="detail.php?id=<?php echo $row['id']; ?>">Detail</a> |
                 <a href="edit.php?id=<?php echo $row['id']; ?>">Edit</a> | 
-                <a href="hapus.php?id=<?php echo $row['id']; ?>">hapus</a>  |
+                <a href="hapus.php?id=<?php echo $row['id']; ?>" onclick="return confirm('Yakin anda akan menghapus data ini?')">hapus</a>  
                 
             </td>
         </tr>
