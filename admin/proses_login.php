@@ -13,7 +13,7 @@ $admin = mysqli_fetch_assoc($hasil);
 
 if ($admin && password_verify($password, $admin['password'])) {
     $_SESSION['admin'] = $admin['username'];
-    header("Location: data_pendaftar.php");
+    header("Location: dashboard.php");
     exit;
 } else {
     header("Location: login.php?error=1");
