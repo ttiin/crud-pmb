@@ -13,6 +13,7 @@ $query = mysqli_query($conn, "SELECT * FROM pendaftar ORDER BY id DESC");
 </head>
 <body>
     <h1>Data Pendaftar</h1>
+    <p><a href="logout.php"></a></p>
 
     <table border="1" cellpadding="8" cellspacing="8">
         <tr>
