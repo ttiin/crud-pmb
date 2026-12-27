@@ -1,4 +1,5 @@
 <?php
+include "cek_login.php";
 include "../koneksi.php";
 
 $query = mysqli_query($conn, "SELECT * FROM pendaftar ORDER BY id DESC");
