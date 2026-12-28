@@ -28,6 +28,13 @@ if (isset($_GET['cari']) && $_GET['cari'] != "") {
     <p><a href="logout.php">Logout</a></p>
     <p><a href="dashboard.php">Dashboard</a></p>
 
+    <form method="GET" action="data_pendaftar.php">
+        <input type="text" name="cari" placeholder="Cari nama atau no pendaftaran" value="<?php echo htmlspecialchars($cari); ?>">
+        <button type="submit">cari</button>
+        <a href="data_pendaftar.php">Reset</a>
+    </form>
+    <br>
+
     <table border="1" cellpadding="8" cellspacing="8">
         <tr>
             <th>No</th>
