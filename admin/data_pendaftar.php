@@ -69,5 +69,8 @@ if (isset($_GET['cari']) && $_GET['cari'] != "") {
         </tr>
         <?php } ?>
     </table>
+    <?php if ($no == 1) { ?>
+        <p>Data tidak ditemukan.</p>
+    <?php } ?>
 </body>
 </html>
