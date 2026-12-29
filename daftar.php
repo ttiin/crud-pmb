@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>from pendaftaran</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
     <h1>form pendaftaran mahasiswa baru</h1>
