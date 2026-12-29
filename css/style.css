@@ -65,3 +65,10 @@ button {
 button:hover {
     background-color: #546e7a;
 }
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 6px;
+    max-width: 420px;
+}
