@@ -30,3 +30,29 @@ th, td {
 tr:hover td {
     background-color: #eef3fb;
 }
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="password"],
+textarea
+select {
+    padding: 8px;
+    border: 1px solid #b0bec5;
+    border-radius: 4px;
+    width: 260px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #78909c;
+    color: white;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #546e7a;
+}
