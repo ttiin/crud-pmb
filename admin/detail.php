@@ -25,7 +25,7 @@ if (!$row) {
 <body>
     <h1>Detail pendaftar</h1>
 
-    <table border="1" cellpadding="8" cellspacing="0">
+    <table>
         <tr>
             <th> No pendaftaran</th>
             <td><?php echo htmlspecialchars($row['no_pendaftaran']); ?></td>

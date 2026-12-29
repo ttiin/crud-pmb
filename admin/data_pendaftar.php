@@ -36,7 +36,7 @@ if (isset($_GET['cari']) && $_GET['cari'] != "") {
     </form>
     <br>
 
-    <table border="1" cellpadding="8" cellspacing="8">
+    <table>
         <tr>
             <th>No</th>
             <th>No pendaftaran</th>
