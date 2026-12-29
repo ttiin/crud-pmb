@@ -1,14 +1,23 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
-    color: black;
+    background-color: #eceff1;
+    margin: 0;
+    padding: 20px;
+    color: #37474f;
 }
 
 h1 {
-    color: bisque;
+    color: #455a64;
 }
+
 a {
-    color: black;
+    color: #546e7a;
+    text-decoration: none;
+}
+
+a :hover {
+    color: #263238;
+    text-decoration: underline;
 }
 
 table {
@@ -18,17 +27,17 @@ table {
 }
 
 th {
-    background-color: #1f3b73;
+    background-color: #90a4ae;
     color: white;
     text-align: left;
 }
 th, td {
     padding: 10%;
-    border: 1px solid #ddd;
+    border: 1px solid #cfd8dc;
 }
 
 tr:hover td {
-    background-color: #eef3fb;
+    background-color: #f5f7f8;
 }
 
 input[type="text"],
