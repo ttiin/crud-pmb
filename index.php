@@ -10,6 +10,8 @@ include "koneksi.php";
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+    <?php include "includes/header.php"; ?>
+    
     <h1>penerimaan mahasiswa baru</h1>
     <p>selamat datang di sistem penerimaan mahasiswa baru</p>
     <a href="daftar.php">daftar sekarang</a>

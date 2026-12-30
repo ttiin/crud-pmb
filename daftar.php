@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+    <?php include "includes/header.php"; ?>
+    
     <h1>form pendaftaran mahasiswa baru</h1>
 
     <form action="proses_daftar.php" method="POST">

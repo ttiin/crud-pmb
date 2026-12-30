@@ -10,6 +10,8 @@ $no_pendaftaran = $_GET['no'];
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
+    <?php include "includes/header.php"; ?>
+    
     <h1>pendaftaran berhasil</h1>
     <p>terima kasih sudah mendaftar.</p>
     <p>Nomor pendaftaranmu: <strong><?php echo htmlspecialchars($no_pendaftaran); ?></strong></p>
