@@ -17,5 +17,6 @@ $no_pendaftaran = $_GET['no'];
     <p>Nomor pendaftaranmu: <strong><?php echo htmlspecialchars($no_pendaftaran); ?></strong></p>
     <p>Simpan nomor ini untuk mengecek status pendaftaranmu.</p>
     <a href="index.php">kembali ke Beranda</a>
+    <p>&copy; 2026 Sistem PMB</p>
 </body>
 </html>

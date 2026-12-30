@@ -57,5 +57,6 @@
         </p>
         <button type="submit">daftar</button>
     </form>
+    <p>&copy; 2026 Sistem PMB</p>
 </body>
 </html>
