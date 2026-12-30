@@ -22,3 +22,5 @@ CREATE TABLE admin (
     username VARCHAR(50) NOT NULL,
     password VARCHAR(255) NOT NULL
 );
+
+INSERT INTO admin (username, password) VALUES ('admin', '$2y$10$QwcWfcQ6KJtPNSGAynmJxuiFmYixit0MURhGboHaSwnG52FUB1xQq');
