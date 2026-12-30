@@ -15,7 +15,7 @@ a {
     text-decoration: none;
 }
 
-a :hover {
+a:hover {
     color: #263238;
     text-decoration: underline;
 }
@@ -32,7 +32,7 @@ th {
     text-align: left;
 }
 th, td {
-    padding: 10%;
+    padding: 10px;
     border: 1px solid #cfd8dc;
 }
 
@@ -44,7 +44,7 @@ input[type="text"],
 input[type="email"],
 input[type="date"],
 input[type="password"],
-textarea
+textarea,
 select {
     padding: 8px;
     border: 1px solid #b0bec5;
