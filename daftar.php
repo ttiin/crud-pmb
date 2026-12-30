@@ -22,7 +22,7 @@
         </p>
         <p>
             <label>No HP</label><br>
-            <input type="text" name="no_hp" require>
+            <input type="text" name="no_hp" pattern="[0-9]{10,15}" title="isi dengan angka 10 sampai 15 digit" required>
         </p>
         <p>
             <label>Jenis kelamin</label><br>
