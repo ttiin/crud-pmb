@@ -12,11 +12,13 @@ $no_pendaftaran = $_GET['no'];
 <body>
     <?php include "includes/header.php"; ?>
     
+    <div class="container">
     <h1>pendaftaran berhasil</h1>
     <p>terima kasih sudah mendaftar.</p>
     <p>Nomor pendaftaranmu: <strong><?php echo htmlspecialchars($no_pendaftaran); ?></strong></p>
     <p>Simpan nomor ini untuk mengecek status pendaftaranmu.</p>
     <a href="index.php">kembali ke Beranda</a>
+    </div>
     <p>&copy; 2026 Sistem PMB</p>
 </body>
 </html>
