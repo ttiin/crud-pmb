@@ -1,43 +1,105 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: Arial, sans-serif;
-    background-color: #eceff1;
+    font-family: 'segoe UI', Arial, sans-serif;
+    background-color: #1e2227;
     margin: 0;
-    padding: 20px;
-    color: #37474f;
+    color: #e3e7eb;
+}
+
+.container {
+    max-width: 1000px;
+    margin:  0 auto;
+    padding: 24px 20px;
+}
+
+nav {
+    background-color: #14171a;
+    padding: 14px 24px;
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    border-bottom: 1px solid #3a414a;
+}
+
+nav a {
+    color: #b8c1ca;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-decoration: none;
+    border-bottom: 2px solid #78909c;
 }
 
 h1 {
-    color: #455a64;
+    color: #ffffff;
+    font-size: 28px;
+    margin-top: 0;
 }
 
 a {
-    color: #546e7a;
+    color: #90a4b5;
     text-decoration: none;
 }
 
 a:hover {
-    color: #263238;
+    color: #ffffff;
     text-decoration: underline;
+}
+
+.hero {
+    background: linear-gradient(135deg, #343b44, #22272d);
+    padding: 60px 30px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #3a414a;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 34px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #607d8b;
+    color: #ffffff;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background-color: #78909c;
+    color: #ffffff;
+    text-decoration: none;
 }
 
 table {
     border-collapse: collapse ;
-    background-color: white;
+    background-color: #2a3037;
     width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 
 th {
-    background-color: #90a4ae;
-    color: white;
+    background-color: #3a434c;
+    color: #ffffff;
     text-align: left;
 }
 th, td {
-    padding: 10px;
-    border: 1px solid #cfd8dc;
+    padding: 12px;
+    border-bottom: 1px solid #3a414a;
 }
 
 tr:hover td {
-    background-color: #f5f7f8;
+    background-color: #323942;
 }
 
 input[type="text"],
@@ -46,32 +108,53 @@ input[type="date"],
 input[type="password"],
 textarea,
 select {
-    padding: 8px;
-    border: 1px solid #b0bec5;
-    border-radius: 4px;
-    width: 260px;
-    box-sizing: border-box;
+    padding: 9px;
+    background-color: #1e2227;
+    color: #e3e7eb;
+    border: 1px solid #4a535d;
+    border-radius: 6px;
+    width: 100%;
+    max-width: 320px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #90a4b5;
 }
 
 button {
-    background-color: #78909c;
-    color: white;
+    background-color: #607d8b;
+    color: #ffffff;
     border: none;
-    padding: 9px 18px;
-    border-radius: 4px;
+    padding: 10px 22px;
+    border-radius: 6px;
     cursor: pointer;
 }
 
 button:hover {
-    background-color: #546e7a;
+    background-color: #78909c;
 }
 
 form {
-    background-color: white;
+    background-color: #2a3037;
     padding: 20px;
-    border-radius: 6px;
-    max-width: 420px;
+    border-radius: 10px;
+    max-width: 460px;
+    border: 1px solid #3a414a;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
+
+.form-cari {
+    background: none;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+    margin-bottom: 14px;
+}
+
 
 .kartu-wadah {
     display: flex;
@@ -81,23 +164,45 @@ form {
 }
 
 .kartu {
-    background-color: white;
+    background-color: #2a3037;
     border-radius: 8px;
     padding: 20px;
     min-width: 160px;
     flex: 1;
-    border-top: 4px solid #90a4ae;
+    border-top: 4px solid #78909c;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 
 .kartu .angka {
     font-size: 32px;
     font-weight: bold;
-    color: #455a64;
+    color: #ffffff;
 }
 
 .kartu .label {
     font-size: 14px;
-    color: #78909c;
+    color: #9aa5b0;
     margin-top: 4px;
+}
+
+.status-menunggu {
+    background: #4a3f1d;
+    color: #f5d77a;
+    padding: 3px 10px;
+    border-radius: 12px;;
+}
+
+.status-diterima {
+    background: #1f3d2b;
+    color: #8fdca8;
+    padding: 3px 10px;
+    border-radius: 12px;;
+}
+
+.status-ditolak {
+    background: #4a2326;
+    color: #f2a0a5;
+    padding: 3px 10px;
+    border-radius: 12px;
 }
 
