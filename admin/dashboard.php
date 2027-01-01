@@ -19,23 +19,26 @@ $ditolak = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS jumlah FRO
     <h1>Dashboard Admin</h1>
     <p>Selamat Datang, <?php echo htmlspecialchars($_SESSION['admin']); ?>!</p>
 
-    <table>
-        <tr>
-            <th>Total pendaftar</th>
-            <th>Menunggu</th>
-            <th>Diterima</th>
-            <th>Ditolak</th>
-        </tr>
-        <tr>
-            <td><?php echo $total; ?></td>
-            <td><?php echo $menunggu; ?></td>
-            <td><?php echo $diterima; ?></td>
-            <td><?php echo $ditolak; ?></td>
-        </tr>
-    </table>
-    <p>
-        <a href="data_pendaftar.php">Lihat data pendaftar</a> |
-        <a href="logout.php">logout</a>
-    </p>
+    <div class="kartu-wadah">
+        <div class="kartu">
+            <div class="angka"><?php echo $total; ?></div>
+            <div class="label">Total pendaftar</div>
+        </div>
+        <div class="kartu">
+            <div class="angka"><?php echo $menunggu; ?></div>
+            <div class="label">Menunggu</div>
+        </div>
+        <div class="kartu">
+            <div class="angka"><?php echo $diterima; ?></div>
+            <div class="label">Diterima</div>
+        </div>
+        <div class="kartu">
+            <div class="angka"><?php echo $ditolak; ?></div>
+            <div class="label">Ditolak</div>
+        </div>
+
+    </div>
+
+    
 </body>
 </html>
