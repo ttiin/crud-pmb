@@ -60,7 +60,7 @@ if (isset($_GET['cari']) && $_GET['cari'] != "") {
             <td><?php echo htmlspecialchars($row['no_hp']); ?></td>
             <td><?php echo htmlspecialchars($row['pilihan_prodi']); ?></td>
             <td><?php echo htmlspecialchars($row['tanggal_daftar']); ?></td>
-            <td><?php echo htmlspecialchars($row['status']); ?></td>
+            <td><span class="status-<?php echo strtolower($row['status']); ?>" echo htmlspecialchars($row['status']); ?></td>
             <td>
                 <a href="detail.php?id=<?php echo $row['id']; ?>">Detail</a> |
                 <a href="edit.php?id=<?php echo $row['id']; ?>">Edit</a> | 
