@@ -12,9 +12,12 @@ include "koneksi.php";
 <body>
     <?php include "includes/header.php"; ?>
 
-    <h1>penerimaan mahasiswa baru</h1>
-    <p>selamat datang di sistem penerimaan mahasiswa baru</p>
-    <a href="daftar.php">daftar sekarang</a>
-    <p>&copy; 2026 Sistem PMB</p>
+    <div class="container">
+        <div class="hero">
+            <h1>penerimaan mahasiswa baru</h1>
+            <p>selamat datang di sistem penerimaan mahasiswa baru</p>
+            <a href="daftar.php">daftar sekarang</a>
+        </div>
+    </div>
 </body>
 </html>
