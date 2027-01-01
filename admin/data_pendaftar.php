@@ -29,7 +29,7 @@ if (isset($_GET['cari']) && $_GET['cari'] != "") {
     <p><a href="logout.php">Logout</a></p>
     <p><a href="dashboard.php">Dashboard</a></p>
 
-    <form method="GET" action="data_pendaftar.php">
+    <form method="GET" action="data_pendaftar.php" class="form-cari">
         <input type="text" name="cari" placeholder="Cari nama atau no pendaftaran" value="<?php echo htmlspecialchars($cari); ?>">
         <button type="submit">cari</button>
         <a href="data_pendaftar.php">Reset</a>
@@ -60,7 +60,7 @@ if (isset($_GET['cari']) && $_GET['cari'] != "") {
             <td><?php echo htmlspecialchars($row['no_hp']); ?></td>
             <td><?php echo htmlspecialchars($row['pilihan_prodi']); ?></td>
             <td><?php echo htmlspecialchars($row['tanggal_daftar']); ?></td>
-            <td><span class="status-<?php echo strtolower($row['status']); ?>" echo htmlspecialchars($row['status']); ?></td>
+            <td><span class="status-<?php echo strtolower($row['status']); ?>" echo htmlspecialchars($row['status']); ?></span></td>
             <td>
                 <a href="detail.php?id=<?php echo $row['id']; ?>">Detail</a> |
                 <a href="edit.php?id=<?php echo $row['id']; ?>">Edit</a> | 
