@@ -62,10 +62,10 @@ include "../koneksi.php";
             <td><?php echo htmlspecialchars($row['pilihan_prodi']); ?></td>
             <td><?php echo htmlspecialchars($row['tanggal_daftar']); ?></td>
             <td><span class="status-<?php echo strtolower($row['status']); ?>" echo htmlspecialchars($row['status']); ?></span></td>
-            <td>
-                <a href="detail.php?id=<?php echo $row['id']; ?>">Detail</a> |
-                <a href="edit.php?id=<?php echo $row['id']; ?>">Edit</a> | 
-                <a href="hapus.php?id=<?php echo $row['id']; ?>" onclick="return confirm('Yakin anda akan menghapus data ini?')">hapus</a>  
+            <td class="aksi">
+                <a href="detail.php?id=<?php echo $row['id']; ?>" class="btn-detail">Detail</a> 
+                <a href="edit.php?id=<?php echo $row['id']; ?>" class="btn-edit">Edit</a> 
+                <a href="hapus.php?id=<?php echo $row['id']; ?>" class="btn-hapus" onclick="return confirm('Yakin anda akan menghapus data ini?')">hapus</a>  
                 
             </td>
         </tr>
