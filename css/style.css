@@ -206,3 +206,14 @@ form {
     border-radius: 12px;
 }
 
+a.kartu {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+a.kartu:hover {
+    background-color: #323942;
+    text-decoration: none;
+}
+
