@@ -2,19 +2,20 @@
 include "cek_login.php";
 include "../koneksi.php";
 
-$cari = "";
-
-if (isset($_GET['cari']) && $_GET['cari'] != "") {
-    $cari = $_GET['cari'];
+    $cari = isset ($_GET['cari']) ? $_GET['cari'] : "";
+    $status = isset ($_GET['status']) ? $_GET['status'] : "";
     $kata = "%" . $cari . "%";
 
-    $stmt = mysqli_prepare($conn, "SELECT * FROM pendaftar WHERE nama_lengkap LIKE ? OR no_pendaftaran LIKE ? ORDER BY id DESC ");
-    mysqli_stmt_bind_param($stmt, "ss", $kata, $kata);
+    if ($status != "") {
+        $stmt = mysqli_prepare($conn, "SELECT * FROM pendaftar WHERE (nama_lengkap LIKE ? OR no_pendaftaran LIKE ?) AND status = ? ORDER BY id DESC ");
+        mysqli_stmt_bind_param($stmt, "sss", $kata, $kata, $status);
+    } else {
+        $stmt = mysqli_prepare($conn, "SELECT * FROM pendaftar WHERE nama_lengkap LIKE ? OR no_pendaftaran LIKE ? ORDER BY id DESC ");
+        mysqli_stmt_bind_param($stmt, "ss", $kata, $kata);
+    }
+    
     mysqli_stmt_execute($stmt);
     $query = mysqli_stmt_get_result($stmt);
-} else {
-    $query = mysqli_query($conn, "SELECT * FROM pendaftar ORDER BY id DESC");
-}
 ?>
 <!DOCTYPE html>
 <html lang="en">
