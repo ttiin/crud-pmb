@@ -234,5 +234,14 @@ a.kartu:hover {
 .btn-edit {background-color: #607d8b;}
 .btn-hapus {background-color: #7a2e35;}
 
+.login-box {
+    max-width: 380px;
+    margin: 80px auto;
+}
+
+.login-box form {
+    max-width: none;
+}
+
 
 
