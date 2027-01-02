@@ -8,6 +8,10 @@ aplikasi web CRUD sederhana untuk pendaftaran mahasiswa baru, dibuat dengan PHP 
 -Melihat, mencari, mengubah, dan menghapus data pendaftar
 -Halaman detail pendaftar
 
+#akun admin
+-username: admin
+-password: admin123
+
 #cara menjalakannya
 1, pasang XAMPP, lalu jalankan apche dan mysql.
 2. salin forder 'crud-pmb' ke `C:\xampp\htdocs\`.
