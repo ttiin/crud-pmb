@@ -217,3 +217,22 @@ a.kartu:hover {
     text-decoration: none;
 }
 
+.aksi a {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #ffffff;
+}
+
+.aksi a:hover {
+    text-decoration: none;
+    opacity: 0.85;
+}
+
+.btn-detail {background-color: #546e7a;}
+.btn-edit {background-color: #607d8b;}
+.btn-hapus {background-color: #7a2e35;}
+
+
+
